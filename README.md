@@ -65,14 +65,6 @@ npm start
 
 L'adresse de l'API est fixée dans `front-end/src/app/services/server.ts` (par défaut `http://127.0.0.1:8000`).
 
-## Limites connues
-
-- **Base de données incomplète** : le dépôt ne contient que 2 migrations. Les tables des missions, équipes, personnel, etc. ne sont pas décrites ici, car l'export SQL d'origine n'est pas publié (il contient des données). Il faut recréer le schéma à partir des entités de `back-end/omvs/app/Entities`.
-- L'interface Angular porte encore le nom « Senepharma » dans son `package.json` : elle vient d'un projet voisin et a été adaptée.
-- Aucun jeu de données de démonstration.
-- **Pas d'authentification réelle** : l'écran de connexion de l'interface compare simplement l'identifiant et le mot de passe saisis à des valeurs écrites dans le code (`front-end/src/app/components/account/login/login.component.ts`, la vraie connexion est commentée), et les routes de l'API ne sont pas protégées. À corriger avant tout usage réel.
-- Les captures ont été prises avec Laravel Passport ajouté dans une copie de travail : il n'est pas déclaré dans `composer.json`, alors que les tables `oauth_*` existent dans la base d'origine.
-
 ## Sécurité
 
 Aucun identifiant n'est versionné : `.env`, l'export SQL, les archives et les dossiers `vendor` et `node_modules` sont exclus. Le fichier `.env.example` ne contient que des valeurs vides ou génériques.
