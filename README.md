@@ -2,7 +2,7 @@
 
 Application de **gestion de missions** : une API **Laravel 7** et une interface **Angular 7**. Elle sert à préparer, suivre et archiver des missions (équipes, itinéraires, matériel, personnel, rapports).
 
-> Projet d'apprentissage, non maintenu. Laravel 7 et Angular 7 ne reçoivent plus de correctifs de sécurité : ne pas l'exposer tel quel sur Internet.
+> Application développée pour un client. Laravel 7 et Angular 7 ne reçoivent plus de correctifs de sécurité : ne pas l'exposer tel quel sur Internet.
 
 ## Contenu du dépôt
 
